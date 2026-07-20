@@ -1,0 +1,8 @@
+streamlit
+pandas
+openpyxl
+pandas-stubs
+altair
+toml
+passlib
+streamlit-cookies-manager

@@ -1,0 +1,14 @@
+# Arquivos de banco de dados
+*.db
+
+# Arquivos de segredos e configuração local
+.streamlit/secrets.toml
+config.toml
+
+# Diretórios de cache do Python
+__pycache__/
+*.pyc
+
+# Arquivos de ambiente virtual
+/venv/
+/env/
