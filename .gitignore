@@ -5,6 +5,10 @@
 .streamlit/secrets.toml
 config.toml
 
+# Arquivos de dados exportados
+*.xlsx
+*.csv
+
 # Diretórios de cache do Python
 __pycache__/
 *.pyc
